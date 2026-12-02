@@ -1,0 +1,79 @@
+apps/backend/src/agentclaw/community/core/bot_collaborator/services/collaborator_service.py
+  s_65c38640cafbe2::t_724c63a7dcb339 998-1008,1011-1019,1023,1025-1033
+  s_65c38640cafbe2::t_6f2a775189e1fa 128-130,138
+  s_65c38640cafbe2::t_24189e3d35a334 1020-1021,1024
+  s_65c38640cafbe2::t_921c7e4c5abd04 1022
+  s_65c38640cafbe2::t_0e1bbd691e2b9f 62-64
+  s_65c38640cafbe2::t_3165526b39d348 110-112
+apps/backend/src/agentclaw/community/di/modules/bot_management_module.py
+  s_65c38640cafbe2::t_83817f9d0b7840 227-231
+  s_65c38640cafbe2::t_ad250b96f041e5 491-501
+  s_65c38640cafbe2::t_1c23e28b26b705 526
+  s_65c38640cafbe2::t_c4a9976d84f4e0 563
+  s_65c38640cafbe2::t_98b6674cc1b4ef 138-140
+  s_65c38640cafbe2::t_9242cca3cb645b 489-490
+apps/backend/src/agentclaw/community/di/config.py
+  s_65c38640cafbe2::t_eb4bc8f61dc126 99-114
+apps/backend/tests/community/core/bot_management/services/test_accs_registry_service.py
+  s_65c38640cafbe2::t_9c06feb37def25 1-223
+apps/backend/src/agentclaw/community/core/aicoding/services/architect_rebind_service.py
+  s_65c38640cafbe2::t_30a4fa86e86453 230,237-240,247
+  s_65c38640cafbe2::t_708b73ed5c1953 181
+  s_65c38640cafbe2::t_272e1ed8c70ad5 153-155,162
+  s_65c38640cafbe2::t_ee965aa719711c 10-12
+  s_65c38640cafbe2::t_3b3748c7af137c 118-124,130,134-152,156-161,163-180
+  s_65c38640cafbe2::t_a6b75a4c1f4bcb 5
+  s_65c38640cafbe2::t_9f8824182275c1 32,36
+  s_65c38640cafbe2::t_d4c6412e0c8461 197-201
+  s_65c38640cafbe2::t_247db6781f8148 73-78,106
+apps/backend/src/agentclaw/community/core/bot_management/services/accs_registry_service.py
+  s_65c38640cafbe2::t_73a0264a63c135 1-33,35-67,69-291
+  s_65c38640cafbe2::t_6f917e26c5423a 34
+  s_65c38640cafbe2::t_75f94227fea1f9 68
+apps/backend/src/agentclaw/community/di/modules/config_module.py
+  s_65c38640cafbe2::t_07b211b6072bf2 363-364
+  s_65c38640cafbe2::t_b806094ba63201 365-375
+apps/backend/src/agentclaw/community/di/modules/http_client_module.py
+  s_65c38640cafbe2::t_f60fd03fbd2d42 101-103
+  s_65c38640cafbe2::t_692f7b34419a97 23
+  s_65c38640cafbe2::t_06ba3418dd33da 104-114
+apps/backend/src/agentclaw/community/di/modules/bot_collaborator_module.py
+  s_65c38640cafbe2::t_6c317a9db82c54 19-21
+  s_65c38640cafbe2::t_6856e4756383d8 173,186-189,198
+apps/backend/src/agentclaw/community/core/bot_management/services/bot_service.py
+  s_65c38640cafbe2::t_5cc0ca8d353ff9 422
+  s_65c38640cafbe2::t_17f33e32d10010 4472-4475
+  s_65c38640cafbe2::t_325fef2dbc0bbf 403-405
+  s_65c38640cafbe2::t_95cb12754110b0 1543-1552
+  s_65c38640cafbe2::t_4dc2faef76c58d 53-55
+  s_65c38640cafbe2::t_fd5766b0d1d472 4496-4497,4515
+  s_65c38640cafbe2::t_ab20e477845424 4430-4471,4476-4495,4499-4514,4516-4538,4542,4544-4553
+  s_65c38640cafbe2::t_64a830c31a9572 4539-4540,4543
+  s_65c38640cafbe2::t_41992658d6747b 4498
+  s_65c38640cafbe2::t_419c8c663920a4 2217-2226
+  s_65c38640cafbe2::t_57909211173333 4346-4349
+  s_65c38640cafbe2::t_4f3edbbdff23ae 4541
+apps/backend/tests/community/core/bot_collaborator/services/test_accs_grants_sync.py
+  s_65c38640cafbe2::t_d2405cbbf3a5c8 1-45
+apps/backend/tests/community/core/aicoding/services/test_architect_rebind_service.py
+  s_65c38640cafbe2::t_7e5934355ff75b 382,398
+  s_65c38640cafbe2::t_68a05ff8633c50 40,153,161,169,178,190,203,408-483
+apps/backend/src/agentclaw/community/plugin_api/http_client.py
+  s_65c38640cafbe2::t_2ec693f8585cb1 174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8ad36a33e6541859ec742e37ccd3fb17478b5cbc",
+  "prompts": {},
+  "sessions": {
+    "s_65c38640cafbe2": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "b7442bab-c647-41dd-846a-43be0aa335aa",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": null
+    }
+  }
+}
