@@ -1,0 +1,46 @@
+apps/backend/src/agentclaw/community/di/modules/config_module.py
+  s_65c38640cafbe2::t_5cbe2e44a05844 370,373-375
+  s_65c38640cafbe2::t_4276dd4a15317a 25-29
+apps/backend/src/agentclaw/community/di/accs_registry_config.py
+  s_65c38640cafbe2::t_fdc2064c3c68b8 1-38
+apps/backend/src/agentclaw/community/core/bot_collaborator/services/accs_collaborator_push.py
+  s_65c38640cafbe2::t_25ec47d0e7f5a3 1-46
+apps/backend/src/agentclaw/community/core/bot_management/services/accs_registry_service.py
+  s_65c38640cafbe2::t_230ecfc6ff0f01 182-185
+  s_65c38640cafbe2::t_ccf3f7b0e54c48 104,106-108
+  s_65c38640cafbe2::t_6862646bcc2e17 11
+  s_65c38640cafbe2::t_c6bfe422048802 17-20
+  s_65c38640cafbe2::t_9fe30c1d3b37b2 167,202,209,215-218,221,223,226,228-231,234-236,238,243-244
+  s_65c38640cafbe2::t_39fffed5015de9 35,153,199
+apps/backend/src/agentclaw/community/core/bot_collaborator/services/collaborator_service.py
+  s_65c38640cafbe2::t_7dcf6e30d3ada5 61
+  s_65c38640cafbe2::t_8dd2fbbc55d486 39
+  s_65c38640cafbe2::t_d2f5aa7d9925ae 993,995
+  s_65c38640cafbe2::t_0714dcc690175a 997
+  s_65c38640cafbe2::t_dbf90889c7ebaf 994
+  s_65c38640cafbe2::t_cadb3c3c2a6d67 63,109,125
+apps/backend/src/agentclaw/community/di/modules/bot_management_module.py
+  s_65c38640cafbe2::t_0c846dd4d5c293 141,496
+apps/backend/src/agentclaw/community/di/modules/http_client_module.py
+  s_65c38640cafbe2::t_7567c03b710c86 21,106
+apps/backend/tests/community/core/bot_collaborator/services/test_accs_collaborators_sync.py
+  s_65c38640cafbe2::t_54dcf2a6b7acf0 1,5,9-10,16-17,22,31-34,39-40
+apps/backend/tests/community/core/bot_management/services/test_accs_registry_service.py
+  s_65c38640cafbe2::t_0f000b79b6829a 6,17,59,112,114,119-125,129,131-132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2f6c3ddb4311026c863b93e3ed8602d3df275a57",
+  "prompts": {},
+  "sessions": {
+    "s_65c38640cafbe2": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "b7442bab-c647-41dd-846a-43be0aa335aa",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "chunk.cj <chunk.cj@antgroup.com>"
+    }
+  }
+}
