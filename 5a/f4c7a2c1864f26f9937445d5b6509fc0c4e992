@@ -1,0 +1,62 @@
+apps/backend/src/agentclaw/community/core/bot_management/services/bot_service.py
+  s_449908b096800a::t_9713af577c808b 6784-6789,6796
+  s_449908b096800a::t_04e99d2e85bdb8 4579-4581,4583-4589
+  s_449908b096800a::t_1a214d69ab4eba 4605
+  s_449908b096800a::t_39e04087087dac 4504-4506,4514-4518
+apps/backend/src/agentclaw/community/core/aicoding/services/architect_rebind_service.py
+  s_449908b096800a::t_68111295245a6f 209-216,218,228-231
+apps/backend/tests/community/core/aicoding/services/test_architect_rebind_service.py
+  s_449908b096800a::t_765d80a6b9d655 504,517,525,529-532,535,538-544
+  s_449908b096800a::t_7a1dd700488c3e 396
+  s_449908b096800a::t_10b227cbf2e9b8 453
+  s_449908b096800a::t_853834232b22a8 468
+  s_449908b096800a::t_159ba8dd2a2a93 559,563,572,579,587
+  s_449908b096800a::t_2e0a4617c59cab 578
+apps/backend/tests/community/core/bot_management/services/test_accs_registry_service.py
+  s_449908b096800a::t_734fb628e559d6 72-76
+  s_449908b096800a::t_4bb85775a21cb7 318-347
+  s_449908b096800a::t_50bd04b9c95b6f 432-448,450-454
+  s_449908b096800a::t_8626b188ad814e 391-405
+  s_449908b096800a::t_a6712a0d66ae5d 572-575
+  s_449908b096800a::t_0dee1e13e26dbf 192
+  s_449908b096800a::t_efcbfdcdda5216 21
+  s_449908b096800a::t_a33f132f7a322e 594-597,605-619,627
+  s_449908b096800a::t_a0263b3a1257b6 150-152,154-181,183-184,188-191,201-202,204
+  s_65c38640cafbe2::t_ad337cd9a0b93d 193-194
+apps/backend/src/agentclaw/community/core/bot_management/services/accs_registry_service.py
+  s_449908b096800a::t_1a95f9de4626d5 329,337
+  s_449908b096800a::t_12666c27ac5f5a 302-303
+  s_449908b096800a::t_d8778bb5d2da57 58-67,71,73-76,79-80,85-91,95-104
+  s_449908b096800a::t_3f72cffcd84a73 187-194,197-198,202-205
+  s_449908b096800a::t_a50c2835abd600 392-394
+  s_449908b096800a::t_0bad367b4646d1 31-32
+  s_449908b096800a::t_6b52da94119a9e 234
+  s_449908b096800a::t_b86145b61c6807 361-362,365-368
+  s_449908b096800a::t_12e6735cf2a1c9 290-301,304-313
+apps/backend/src/agentclaw/community/plugin_api/http_client.py
+  s_449908b096800a::t_b61ad7d0c8ce5b 184-189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5af4c7a2c1864f26f9937445d5b6509fc0c4e992",
+  "prompts": {},
+  "sessions": {
+    "s_449908b096800a": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "13e18db2-f5e0-4891-8386-8ba488700463",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "chunk.cj <chunk.cj@antgroup.com>"
+    },
+    "s_65c38640cafbe2": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "b7442bab-c647-41dd-846a-43be0aa335aa",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "chunk.cj <chunk.cj@antgroup.com>"
+    }
+  }
+}
