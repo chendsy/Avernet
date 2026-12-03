@@ -1,0 +1,35 @@
+apps/backend/tests/community/core/bot_management/services/test_accs_registry_service.py
+  s_65c38640cafbe2::t_64f180b52d8158 300,302-305
+  s_65c38640cafbe2::t_90f00d65f1cb73 298-299,301,306-307
+  s_65c38640cafbe2::t_30373f39abfcb8 454-518
+apps/backend/tests/community/core/aicoding/services/test_architect_rebind_service.py
+  s_65c38640cafbe2::t_869f7a7caf6d7c 464,474,477-479,483-505
+  s_65c38640cafbe2::t_56cb15b4b1448e 506
+apps/backend/src/agentclaw/community/core/bot_management/services/accs_registry_service.py
+  s_65c38640cafbe2::t_5065f7c0e641e3 146-147,149-152,154-155
+apps/backend/src/agentclaw/community/core/aicoding/services/architect_rebind_service.py
+  s_65c38640cafbe2::t_04423ad0d1f0d9 153-154,157-158
+  s_65c38640cafbe2::t_93454cd1360aed 170-181
+  s_65c38640cafbe2::t_303985d9316d75 203-206
+apps/backend/src/agentclaw/community/core/bot_management/services/bot_service.py
+  s_65c38640cafbe2::t_d2d290b74281da 6783-6796
+  s_65c38640cafbe2::t_9c08844b825ae4 52-53
+  s_65c38640cafbe2::t_d758fc2f44a07f 4537,4545-4556,4571-4594
+  s_65c38640cafbe2::t_92f9a432f242f2 4595
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "615360ec81a36bff7c348a8bd89512c58aeb95a9",
+  "prompts": {},
+  "sessions": {
+    "s_65c38640cafbe2": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "b7442bab-c647-41dd-846a-43be0aa335aa",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "chunk.cj <chunk.cj@antgroup.com>"
+    }
+  }
+}
